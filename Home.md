@@ -8,7 +8,11 @@ Both owners of a schedule or contributors of a schedule can create Availabilitie
 
 Owners of the schedule will see a table of all the aggregated Availabilities and can use the checkbox inputs to mark which workers can work in which timeslots.  
 
+***
 
+![homepage.PNG](https://diahf.com/PICTURES/homepage.PNG)
+
+***
 
 ***
 
